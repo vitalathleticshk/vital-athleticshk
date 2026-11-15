@@ -66,8 +66,8 @@
     <header class="sticky top-0 z-50 bg-navy text-white shadow-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16 md:h-20">
-                <!-- 品牌標誌 -->
-                <a href="#" class="flex items-center space-x-3 group">
+                <!-- 品牌標誌（點擊返回主頁：課程介紹及時間表） -->
+                <a href="#courses-page" onclick="switchPage('courses'); return false;" class="flex items-center space-x-3 group">
                     <div class="w-10 h-10 rounded-lg bg-orange flex items-center justify-center text-white font-black text-xl shadow-sm group-hover:bg-orange-hover transition">
                         VA
                     </div>
@@ -77,13 +77,18 @@
                     </div>
                 </a>
 
-                <!-- 電腦版導覽連結 -->
-                <nav class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-medium">
-                    <a href="#courses" class="hover:text-orange transition py-2">課程介紹及時間表</a>
-                    <a href="#coach" class="hover:text-orange transition py-2">教練介紹</a>
-                    <a href="#benchmarks" class="hover:text-orange transition py-2">本地學界數據查看</a>
-                    <a href="#u20-rankings" class="hover:text-orange transition py-2">全港U20排名數據</a>
-                    <a href="#contact" class="bg-orange hover:bg-orange-hover text-white font-bold px-5 py-2.5 rounded-lg shadow-sm transition">
+                <!-- 電腦版導覽連結（三大索引頁） -->
+                <nav class="hidden md:flex items-center space-x-3 lg:space-x-6 text-sm font-medium">
+                    <button type="button" data-page="courses" class="nav-page-btn text-orange border-b-2 border-orange font-bold px-3 py-2 transition">
+                        課程介紹及時間表
+                    </button>
+                    <button type="button" data-page="coach" class="nav-page-btn text-white hover:text-orange font-medium px-3 py-2 transition">
+                        教練團隊
+                    </button>
+                    <button type="button" data-page="data" class="nav-page-btn text-white hover:text-orange font-medium px-3 py-2 transition">
+                        本地青少年成績數據
+                    </button>
+                    <a href="#contact" class="bg-orange hover:bg-orange-hover text-white font-bold px-5 py-2.5 rounded-lg shadow-sm transition ml-2">
                         聯絡查詢
                     </a>
                 </nav>
@@ -97,12 +102,17 @@
             </div>
         </div>
 
-        <!-- 手機版摺疊選單 -->
+        <!-- 手機版摺疊選單（三大索引頁） -->
         <div id="mobile-menu" class="hidden md:hidden bg-navy-dark border-t border-slate-700 px-4 pt-3 pb-6 space-y-2">
-            <a href="#courses" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-light">課程介紹及時間表</a>
-            <a href="#coach" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-light">教練介紹</a>
-            <a href="#benchmarks" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-light">本地學界數據查看</a>
-            <a href="#u20-rankings" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-light">全港U20排名數據</a>
+            <button type="button" data-page="courses" class="mobile-page-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-bold text-orange bg-navy-light">
+                課程介紹及時間表（主頁）
+            </button>
+            <button type="button" data-page="coach" class="mobile-page-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-light">
+                教練團隊
+            </button>
+            <button type="button" data-page="data" class="mobile-page-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-light">
+                本地青少年成績數據
+            </button>
             <div class="pt-2">
                 <a href="#contact" class="mobile-link block w-full text-center bg-orange hover:bg-orange-hover text-white font-bold px-4 py-3 rounded-lg">
                     聯絡查詢
@@ -111,6 +121,10 @@
         </div>
     </header>
 
+    <!-- ========================================== -->
+    <!-- 索引頁 1（主頁）：課程介紹及時間表          -->
+    <!-- ========================================== -->
+    <div id="page-courses" class="page-view">
     <!-- 主視覺區 (Hero Section) -->
     <section class="relative bg-navy text-white overflow-hidden border-b-4 border-orange">
         <!-- 背景幾何裝飾 -->
@@ -140,12 +154,12 @@
                         <span>查看訓練班時間表及收費</span>
                         <i class="fa-solid fa-arrow-right text-sm"></i>
                     </a>
-                    <a href="#benchmarks" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 font-semibold px-6 py-3.5 rounded-lg transition">
-                        2025-2026 元朗及屯門學界數據
-                    </a>
-                    <a href="#u20-rankings" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 font-semibold px-6 py-3.5 rounded-lg transition">
-                        全香港 U20 排名數據
-                    </a>
+                    <button type="button" onclick="switchPage('coach')" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 font-semibold px-6 py-3.5 rounded-lg transition">
+                        認識教練團隊
+                    </button>
+                    <button type="button" onclick="switchPage('data')" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 font-semibold px-6 py-3.5 rounded-lg transition">
+                        本地青少年成績數據
+                    </button>
                 </div>
             </div>
         </div>
@@ -300,13 +314,18 @@
             </div>
         </div>
     </section>
+    </div>
 
-    <!-- 核心功能區 2：教練介紹 -->
+    <!-- ========================================== -->
+    <!-- 索引頁 2：教練團隊                          -->
+    <!-- ========================================== -->
+    <div id="page-coach" class="page-view hidden">
+    <!-- 核心功能區 2：教練團隊 -->
     <section id="coach" class="py-16 md:py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-12">
-                <span class="text-orange font-bold text-sm tracking-widest uppercase block mb-2">Coach Profile</span>
-                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy">教練介紹</h2>
+                <span class="text-orange font-bold text-sm tracking-widest uppercase block mb-2">Coaching Team</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy">教練團隊</h2>
                 <div class="w-16 h-1.5 bg-orange rounded-full mt-3"></div>
             </div>
 
@@ -481,6 +500,32 @@
             </div>
         </div>
     </section>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 索引頁 3：本地青少年成績數據                -->
+    <!-- ========================================== -->
+    <div id="page-data" class="page-view hidden">
+    <!-- 數據頁頂部導覽橫幅 -->
+    <div class="bg-navy text-white border-b-4 border-orange py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="text-orange font-bold text-xs sm:text-sm tracking-widest uppercase block mb-2">Local Youth Athletics Data</span>
+            <h1 class="text-2xl sm:text-4xl font-black tracking-tight">本地青少年成績數據</h1>
+            <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-3xl">
+                整合 2025-2026 年度元朗及屯門中學田徑學界決賽頭 8 名成績指標，以及 2026 年度全香港 U20 田徑排名頭 10 名官方數據，助學員清晰訂立階段性訓練目標。
+            </p>
+            <div class="flex flex-wrap gap-3 mt-6">
+                <a href="#benchmarks" class="bg-orange hover:bg-orange-hover text-white font-bold px-5 py-2.5 rounded-lg text-sm transition flex items-center space-x-2 shadow-sm">
+                    <i class="fa-solid fa-school"></i>
+                    <span>本地學界數據查看（元朗及屯門區）</span>
+                </a>
+                <a href="#u20-rankings" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 font-bold px-5 py-2.5 rounded-lg text-sm transition flex items-center space-x-2">
+                    <i class="fa-solid fa-ranking-star"></i>
+                    <span>全香港 U20 排名數據查看</span>
+                </a>
+            </div>
+        </div>
+    </div>
 
     <!-- 核心功能區 3：本地學界數據查看 & 即時差距分析器 -->
     <section id="benchmarks" class="py-16 md:py-24 bg-slatebg border-t border-slate-200">
@@ -651,9 +696,9 @@
                                 </div>
                             </div>
                             <div class="pt-1">
-                                <a href="#courses" class="block w-full text-center bg-orange hover:bg-orange-hover text-white font-bold py-2.5 px-4 rounded-lg text-sm transition shadow">
+                                <button type="button" onclick="switchPage('courses', 'courses')" class="block w-full text-center bg-orange hover:bg-orange-hover text-white font-bold py-2.5 px-4 rounded-lg text-sm transition shadow">
                                     立即聯絡報名訓練
-                                </a>
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -806,9 +851,9 @@
                                 </div>
                             </div>
                             <div class="pt-1">
-                                <a href="#courses" class="block w-full text-center bg-navy hover:bg-navy-light text-white font-bold py-2.5 px-4 rounded-lg text-sm transition shadow">
+                                <button type="button" onclick="switchPage('courses', 'courses')" class="block w-full text-center bg-navy hover:bg-navy-light text-white font-bold py-2.5 px-4 rounded-lg text-sm transition shadow">
                                     查詢訓練課程
-                                </a>
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -817,6 +862,7 @@
             </div>
         </div>
     </section>
+    </div>
 
     <!-- 頁尾與聯絡資訊區 (Footer) -->
     <footer id="contact" class="bg-navy text-white border-t-4 border-orange">
@@ -866,10 +912,9 @@
             <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400">
                 <p>&copy; 2026 VITAL ATHLETICS 輝途田徑. All rights reserved.</p>
                 <div class="flex flex-wrap gap-4 sm:gap-6 mt-3 sm:mt-0">
-                    <a href="#courses" class="hover:text-white transition">課程介紹</a>
-                    <a href="#coach" class="hover:text-white transition">教練介紹</a>
-                    <a href="#benchmarks" class="hover:text-white transition">本地學界數據</a>
-                    <a href="#u20-rankings" class="hover:text-white transition">全港U20排名數據</a>
+                    <button type="button" onclick="switchPage('courses')" class="hover:text-white transition">課程介紹及時間表</button>
+                    <button type="button" onclick="switchPage('coach')" class="hover:text-white transition">教練團隊</button>
+                    <button type="button" onclick="switchPage('data')" class="hover:text-white transition">本地青少年成績數據</button>
                 </div>
             </div>
         </div>
@@ -890,6 +935,67 @@
             link.addEventListener('click', () => {
                 mobileMenu.classList.add('hidden');
             });
+        });
+
+        // 三大索引頁切換邏輯
+        const pageViews = {
+            courses: document.getElementById('page-courses'),
+            coach: document.getElementById('page-coach'),
+            data: document.getElementById('page-data')
+        };
+        const navPageBtns = document.querySelectorAll('.nav-page-btn');
+        const mobilePageBtns = document.querySelectorAll('.mobile-page-btn');
+
+        function switchPage(pageId, scrollTargetId = null) {
+            if (!pageViews[pageId]) return;
+
+            // 隱藏所有索引頁，只顯示當前選取的索引頁
+            Object.keys(pageViews).forEach(key => {
+                if (key === pageId) {
+                    pageViews[key].classList.remove('hidden');
+                } else {
+                    pageViews[key].classList.add('hidden');
+                }
+            });
+
+            // 更新電腦版頂部導覽按鈕高亮狀態
+            navPageBtns.forEach(btn => {
+                if (btn.dataset.page === pageId) {
+                    btn.className = "nav-page-btn text-orange border-b-2 border-orange font-bold px-3 py-2 transition";
+                } else {
+                    btn.className = "nav-page-btn text-white hover:text-orange font-medium px-3 py-2 transition";
+                }
+            });
+
+            // 更新手機版導覽按鈕高亮狀態
+            mobilePageBtns.forEach(btn => {
+                if (btn.dataset.page === pageId) {
+                    btn.className = "mobile-page-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-bold text-orange bg-navy-light";
+                } else {
+                    btn.className = "mobile-page-btn w-full text-left block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-light";
+                }
+            });
+
+            // 收起手機版選單
+            mobileMenu.classList.add('hidden');
+
+            // 捲動至指定區塊或回到頁面頂部
+            if (scrollTargetId) {
+                const targetEl = document.getElementById(scrollTargetId);
+                if (targetEl) {
+                    targetEl.scrollIntoView({ behavior: 'smooth' });
+                    return;
+                }
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        navPageBtns.forEach(btn => {
+            btn.addEventListener('click', () => switchPage(btn.dataset.page));
+        });
+
+        mobilePageBtns.forEach(btn => {
+            btn.addEventListener('click', () => switchPage(btn.dataset.page));
         });
 
         // 教練相片預覽載入支援（若本地圖檔於沙盒環境未自動掛載時可使用）
