@@ -233,18 +233,6 @@
                                     <span class="inline-block bg-orange-light text-orange font-bold px-3 py-1 rounded-full text-xs">預備中</span>
                                 </td>
                             </tr>
-                            <tr class="bg-white hover:bg-[#E9EFF6] transition">
-                                <td class="py-4 px-4 font-semibold whitespace-nowrap">星期日</td>
-                                <td class="py-4 px-4 whitespace-nowrap font-mono">09:00 - 10:00</td>
-                                <td class="py-4 px-4 whitespace-nowrap">天水圍運動場/屯門鄧肇堅運動場</td>
-                                <td class="py-4 px-4 font-medium whitespace-nowrap">幼兒田徑興趣班</td>
-                                <td class="py-4 px-4">趣味田徑體驗、協調訓練</td>
-                                <td class="py-4 px-4 whitespace-nowrap">3-6 歲幼兒</td>
-                                <td class="py-4 px-4 whitespace-nowrap">梁sir</td>
-                                <td class="py-4 px-4 text-center whitespace-nowrap">
-                                    <span class="inline-block bg-orange-light text-orange font-bold px-3 py-1 rounded-full text-xs">預備中</span>
-                                </td>
-                            </tr>
                         </tbody>
                     </table>
                 </div>
@@ -268,14 +256,6 @@
                             </tr>
                         </thead>
                         <tbody id="fee-tbody" class="divide-y divide-slate-200 text-sm md:text-base text-navy">
-                            <tr class="hover:bg-slate-50 transition">
-                                <td class="py-4 px-5 font-semibold whitespace-nowrap">幼兒田徑興趣班</td>
-                                <td class="py-4 px-5 whitespace-nowrap">3-6 歲幼兒</td>
-                                <td class="py-4 px-5 text-center whitespace-nowrap">4 堂 (每月)</td>
-                                <td class="py-4 px-5 text-right font-bold font-mono whitespace-nowrap">$500</td>
-                                <td class="py-4 px-5 text-right font-bold font-mono whitespace-nowrap">$140</td>
-                                <td class="py-4 px-5 font-medium text-navy">首次試堂優惠$100（單堂）</td>
-                            </tr>
                             <tr class="hover:bg-slate-50 transition">
                                 <td class="py-4 px-5 font-semibold whitespace-nowrap">青少年短跑班</td>
                                 <td class="py-4 px-5 whitespace-nowrap">12-17 歲中小學生</td>
@@ -512,7 +492,7 @@
             <span class="text-orange font-bold text-xs sm:text-sm tracking-widest uppercase block mb-2">Local Youth Athletics Data</span>
             <h1 class="text-2xl sm:text-4xl font-black tracking-tight">本地青少年成績數據</h1>
             <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-3xl">
-                整合 2025-2026 年度元朗及屯門中學田徑學界決賽頭 8 名成績指標，以及 2026 年度全香港 U20 田徑排名頭 10 名官方數據，助學員清晰訂立階段性訓練目標。
+                整合 2025-2026 年度元朗及屯門中學田徑學界決賽頭 8 名成績指標（100米、200米、400米、100米/110米跨欄、跳高、跳遠、三級跳），以及 2026 年度全香港 U20 及 U18 田徑排名頭 10 名官方數據，助學員清晰訂立階段性訓練目標。
             </p>
             <div class="flex flex-wrap gap-3 mt-6">
                 <a href="#benchmarks" class="bg-orange hover:bg-orange-hover text-white font-bold px-5 py-2.5 rounded-lg text-sm transition flex items-center space-x-2 shadow-sm">
@@ -521,7 +501,7 @@
                 </a>
                 <a href="#u20-rankings" class="bg-white/10 hover:bg-white/20 text-white border border-white/30 font-bold px-5 py-2.5 rounded-lg text-sm transition flex items-center space-x-2">
                     <i class="fa-solid fa-ranking-star"></i>
-                    <span>全香港 U20 排名數據查看</span>
+                    <span>全香港青少年排名數據查看（U20 / U18）</span>
                 </a>
             </div>
         </div>
@@ -534,31 +514,35 @@
                 <span class="text-orange font-bold text-sm tracking-widest uppercase block mb-2">2025-2026 Yuen Long & Tuen Mun Secondary Schools Athletics Results</span>
                 <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy">本地學界數據查看（2025-2026年度元朗及屯門中學田徑學界比賽）</h2>
                 <p class="text-slate-600 text-sm sm:text-base mt-2">
-                    以下顯示中國香港學界體育聯會元朗區及屯門區中學分會 2025-2026 年度校際田徑比賽（100米、200米、400米、跳遠）決賽第 1 名至第 8 名官方成績指標，作為學員的訓練目標。
+                    以下顯示中國香港學界體育聯會元朗區及屯門區中學分會 2025-2026 年度校際田徑比賽（100米、200米、400米、100米/110米跨欄、跳高、跳遠、三級跳）決賽第 1 名至第 8 名官方成績指標，作為學員的訓練目標。
                 </p>
                 <div class="w-16 h-1.5 bg-orange rounded-full mt-3"></div>
             </div>
 
-            <!-- 篩選控制列（包含分區切換按鈕） -->
-            <div class="bg-white p-4 sm:p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- 篩選控制列（包含分區與7個項目切換按鈕） -->
+            <div class="bg-white p-4 sm:p-6 rounded-xl shadow-sm border border-slate-200 mb-8 space-y-5">
+                <!-- 第一行：項目選擇（7個項目） -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">1. 選擇田徑項目</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2" id="event-tabs">
+                        <button type="button" data-event="100m" class="event-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">100米</button>
+                        <button type="button" data-event="200m" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">200米</button>
+                        <button type="button" data-event="400m" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">400米</button>
+                        <button type="button" data-event="hurdles" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">100/110米欄</button>
+                        <button type="button" data-event="hj" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">跳高</button>
+                        <button type="button" data-event="lj" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">跳遠</button>
+                        <button type="button" data-event="tj" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">三級跳</button>
+                    </div>
+                </div>
+
+                <!-- 第二行：分區、性別、組別選擇 -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 border-t border-slate-100">
                     <!-- 分區選擇 -->
                     <div>
-                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">1. 選擇學界分區</label>
+                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">2. 選擇學界分區</label>
                         <div class="grid grid-cols-2 gap-2" id="district-tabs">
                             <button type="button" data-district="YL" class="district-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">元朗區</button>
                             <button type="button" data-district="TM" class="district-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">屯門區</button>
-                        </div>
-                    </div>
-
-                    <!-- 項目選擇 -->
-                    <div>
-                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">2. 選擇田徑項目</label>
-                        <div class="grid grid-cols-4 gap-2" id="event-tabs">
-                            <button type="button" data-event="100m" class="event-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">100米</button>
-                            <button type="button" data-event="200m" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">200米</button>
-                            <button type="button" data-event="400m" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">400米</button>
-                            <button type="button" data-event="lj" class="event-btn bg-slatebg text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition">跳遠</button>
                         </div>
                     </div>
 
@@ -596,10 +580,10 @@
                         <span id="table-unit-badge" class="bg-orange text-white text-xs font-bold px-3 py-1 rounded-full self-start sm:self-auto">單位：秒 (s)｜人手計時成績*</span>
                     </div>
 
-                    <!-- 短跑項目人手計時特別提示條 -->
+                    <!-- 短跑/跨欄項目人手計時特別提示條 -->
                     <div id="yl-handtime-banner" class="bg-orange-light border-b border-orange/20 px-6 py-2.5 flex items-center space-x-2 text-xs sm:text-sm font-bold text-navy">
                         <i class="fa-solid fa-stopwatch text-orange"></i>
-                        <span>* 短跑項目（100米、200米、400米）成績為人手計時成績*</span>
+                        <span>* 徑賽項目（100米、200米、400米、100米/110米跨欄）成績為人手計時成績*</span>
                     </div>
 
                     <div class="overflow-x-auto">
@@ -617,7 +601,7 @@
                         </table>
                     </div>
                     <div id="table-footnote" class="px-6 py-3 bg-slate-50 border-t border-slate-200 text-xs text-slate-600 space-y-1">
-                        <p class="font-semibold text-orange" id="yl-footnote-handtime">* 提示：短跑項目（100米、200米、400米）成績為人手計時成績*。</p>
+                        <p class="font-semibold text-orange" id="yl-footnote-handtime">* 提示：徑賽項目（100米、200米、400米、100米/110米跨欄）成績為人手計時成績*。</p>
                         <p id="district-footnote-source">* 資料源自 2025-2026 年度中國香港學界體育聯會元朗區中學分會校際田徑比賽官方成績公佈。</p>
                     </div>
                 </div>
@@ -661,7 +645,7 @@
                                 </button>
                             </div>
                             <p id="input-helper" class="text-xs text-slate-500 mt-1.5">
-                                提示：請輸入秒數（元朗學界短跑項目成績為人手計時成績*）。
+                                提示：請輸入秒數（元朗學界徑賽項目成績為人手計時成績*）。
                             </p>
                         </div>
 
@@ -691,13 +675,13 @@
                                 <div>
                                     <h4 class="font-bold text-sm sm:text-base">元朗及屯門區學員：一齊向學界決賽進發！</h4>
                                     <p class="text-xs text-slate-300 mt-1 leading-relaxed">
-                                        訓練班逢星期三於<strong>天水圍運動場</strong>、逢星期五於<strong>屯門鄧肇堅運動場</strong>進行。由梁sir親自指導短跑技巧、速度訓練及跳遠技術，助你突破個人最佳成績，踏上學界頒獎台！
+                                        訓練班逢星期三於<strong>天水圍運動場</strong>、逢星期五於<strong>屯門鄧肇堅運動場</strong>進行。由梁sir親自指導短跑技巧、速度訓練及跳躍技術，助你突破個人最佳成績，踏上學界頒獎台！
                                     </p>
                                 </div>
                             </div>
                             <div class="pt-1">
                                 <button type="button" onclick="switchPage('courses', 'courses')" class="block w-full text-center bg-orange hover:bg-orange-hover text-white font-bold py-2.5 px-4 rounded-lg text-sm transition shadow">
-                                    立即聯絡報名訓練
+                                    查看訓練班時間表
                                 </button>
                             </div>
                         </div>
@@ -708,52 +692,65 @@
         </div>
     </section>
 
-    <!-- 核心功能區 4：全香港 U20 排名數據查看 & 即時差距分析器（獨立分開顯示） -->
+    <!-- 核心功能區 4：全香港青少年排名數據查看（U20 / U18） & 即時差距分析器 -->
     <section id="u20-rankings" class="py-16 md:py-24 bg-white border-t border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="mb-10">
-                <span class="text-orange font-bold text-sm tracking-widest uppercase block mb-2">2026 Hong Kong Ranking (U20)</span>
-                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy">全香港 U20 排名數據查看</h2>
+                <span class="text-orange font-bold text-sm tracking-widest uppercase block mb-2">2026 Hong Kong Junior Ranking (U20 / U18)</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-navy">全香港青少年排名數據查看（U20 / U18）</h2>
                 <p class="text-slate-600 text-sm sm:text-base mt-2">
-                    以下整理 2026 年度全香港 U20 田徑排名（100米、200米、400米、跳遠）男、女子第 1 名至第 10 名官方成績指標。
+                    以下整理 2026 年度全香港 U20 及 U18 田徑排名（100米、200米、400米、100米/110米跨欄、跳高、跳遠、三級跳）男、女子第 1 名至第 10 名官方成績指標。
                 </p>
                 <div class="w-16 h-1.5 bg-orange rounded-full mt-3"></div>
             </div>
 
-            <!-- U20 篩選控制列 -->
-            <div class="bg-slatebg p-4 sm:p-6 rounded-xl shadow-sm border border-slate-200 mb-8">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- 項目選擇 -->
+            <!-- 全港青少年排名篩選控制列 -->
+            <div class="bg-slatebg p-4 sm:p-6 rounded-xl shadow-sm border border-slate-200 mb-8 space-y-5">
+                <!-- 第一行：項目選擇（7個項目） -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">1. 選擇田徑項目</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2" id="u20-event-tabs">
+                        <button type="button" data-event="100m" class="u20-event-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">100米</button>
+                        <button type="button" data-event="200m" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">200米</button>
+                        <button type="button" data-event="400m" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">400米</button>
+                        <button type="button" data-event="hurdles" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">100/110米欄</button>
+                        <button type="button" data-event="hj" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">跳高</button>
+                        <button type="button" data-event="lj" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">跳遠</button>
+                        <button type="button" data-event="tj" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">三級跳</button>
+                    </div>
+                </div>
+
+                <!-- 第二行：年齡組別（U20 / U18）與性別選擇 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2 border-t border-slate-200/70">
+                    <!-- 年齡組別選擇 -->
                     <div>
-                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">1. 選擇田徑項目</label>
-                        <div class="grid grid-cols-4 gap-2" id="u20-event-tabs">
-                            <button type="button" data-event="100m" class="u20-event-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">100米</button>
-                            <button type="button" data-event="200m" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">200米</button>
-                            <button type="button" data-event="400m" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">400米</button>
-                            <button type="button" data-event="lj" class="u20-event-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">跳遠</button>
+                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">2. 選擇年齡組別</label>
+                        <div class="grid grid-cols-2 gap-2" id="u20-age-tabs">
+                            <button type="button" data-age="U20" class="u20-age-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">U20 組別</button>
+                            <button type="button" data-age="U18" class="u20-age-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">U18 組別</button>
                         </div>
                     </div>
 
                     <!-- 性別選擇 -->
                     <div>
-                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">2. 選擇組別 / 性別</label>
+                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">3. 選擇性別</label>
                         <div class="grid grid-cols-2 gap-2" id="u20-gender-tabs">
-                            <button type="button" data-gender="M" class="u20-gender-btn bg-navy text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">男子 U20 (Men U20)</button>
-                            <button type="button" data-gender="F" class="u20-gender-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">女子 U20 (Women U20)</button>
+                            <button type="button" data-gender="M" class="u20-gender-btn bg-navy text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm">男子組 (Men)</button>
+                            <button type="button" data-gender="F" class="u20-gender-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200">女子組 (Women)</button>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- 左側全港 U20 頭 10 名成績表 + 右側即時差距分析器 -->
+            <!-- 左側全港頭 10 名成績表 + 右側即時差距分析器 -->
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                 
-                <!-- 左側：全港 U20 第 1 名至第 10 名成績指標表 (7 columns on lg) -->
+                <!-- 左側：全港 U20 / U18 第 1 名至第 10 名成績指標表 (7 columns on lg) -->
                 <div class="lg:col-span-7 bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
                     <div class="bg-navy px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
                         <div>
                             <h3 id="u20-table-title" class="text-lg font-bold text-white">男子 U20 — 100米 全港排名成績指標</h3>
-                            <p id="u20-table-subtitle" class="text-xs text-slate-300 mt-0.5">Hong Kong Ranking &lt;Men (U20)&gt; (2026-01-01 to 2026-12-31)</p>
+                            <p id="u20-table-subtitle" class="text-xs text-slate-300 mt-0.5">Hong Kong Ranking &lt;Men (U20)&gt; (2026-01-01 to 2026-10-31)</p>
                         </div>
                         <span id="u20-unit-badge" class="bg-orange text-white text-xs font-bold px-3 py-1 rounded-full self-start sm:self-auto">單位：秒 (s)</span>
                     </div>
@@ -773,7 +770,7 @@
                         </table>
                     </div>
                     <div class="px-6 py-3 bg-slate-50 border-t border-slate-200 text-xs text-slate-500">
-                        * 註：資料源自 2026 年度香港田徑排名（Hong Kong Ranking U20）官方成績表（不計算超風速 WA 紀錄）。
+                        * 註：資料源自 2026 年度香港田徑排名（Hong Kong Ranking U20 / U18）官方成績表（不計算超風速 WA 紀錄）。
                     </div>
                 </div>
 
@@ -784,7 +781,7 @@
                             <i class="fa-solid fa-chart-line text-orange text-xl"></i>
                             <h3 class="text-lg font-extrabold">距離香港頭 10 名還有多遠？</h3>
                         </div>
-                        <p class="text-xs text-slate-300 mt-1">即時差距分析器｜輸入你的個人成績，對比全港 U20 頭 10 名及榜首紀錄</p>
+                        <p id="u20-analyzer-subtitle" class="text-xs text-slate-300 mt-1">即時差距分析器｜輸入你的個人成績，對比全港 U20 頭 10 名及榜首紀錄</p>
                     </div>
 
                     <div class="p-6 space-y-5">
@@ -846,7 +843,7 @@
                                 <div>
                                     <h4 class="font-bold text-navy text-sm sm:text-base">目標衝擊全港青年排名！</h4>
                                     <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                                        跟隨香港十項全能紀錄保持者及現役港隊代表<strong>梁sir</strong>系統化訓練，針對短跑步幅爆發力、擺臂技術與跳遠技術全面提升競技水平。
+                                        跟隨香港十項全能紀錄保持者及現役港隊代表<strong>梁sir</strong>系統化訓練，針對短跑步幅爆發力、擺臂技術與跳躍技術全面提升競技水平。
                                     </p>
                                 </div>
                             </div>
@@ -920,7 +917,7 @@
         </div>
     </footer>
 
-    <!-- JavaScript 邏輯：選單互動、2025-2026 元朗學界官方數據庫、2026 全港 U20 排名數據庫、即時差距分析器 -->
+    <!-- JavaScript 邏輯：選單互動、2025-2026 元朗與屯門學界官方數據庫、2026 全港 U20 排名數據庫、即時差距分析器 -->
     <script>
         // 手機版導覽列切換
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -1015,8 +1012,8 @@
         }
 
         /**
-         * 2025-2026年度中國香港學界體育聯會元朗區及屯門區中學分會校際田徑比賽官方決賽成績
-         * 嚴格依據提供之 PDF 官方成績表建立，絕無添加任何虛構數字，亦不顯示學校及運動員姓名
+         * 2025-2026年度中國香港學界體育聯會元朗區中學分會校際田徑比賽官方決賽成績
+         * 嚴格依據提供之 PDF 官方成績表建立（包含 100米、200米、400米、100/110米欄、跳高、跳遠、三級跳）
          */
         const YL_RESULTS_2526 = {
             "100m": {
@@ -1186,7 +1183,7 @@
                         { rank: 1, display: "57.60", val: 57.60 },
                         { rank: 2, display: "58.23", val: 58.23 },
                         { rank: 3, display: "58.27", val: 58.27 },
-                        { rank: 4, display: "59.51", val: 59.51 },
+                        { rank: 4, display: "58.40", val: 58.40 },
                         { rank: 5, display: "58.50", val: 58.50 },
                         { rank: 6, display: "58.98", val: 58.98 },
                         { rank: 7, display: "1:00.77", val: 60.77 },
@@ -1198,18 +1195,18 @@
                         { rank: 1, display: "1:01.58", val: 61.58, note: "New Record" },
                         { rank: 2, display: "1:05.22", val: 65.22 },
                         { rank: 3, display: "1:06.52", val: 66.52 },
-                        { rank: 4, display: "1:07.50", val: 67.50 },
+                        { rank: 4, display: "1:07.57", val: 67.57 },
                         { rank: 5, display: "1:08.17", val: 68.17 },
-                        { rank: 6, display: "1:08.25", val: 68.25 },
-                        { rank: 7, display: "1:10.40", val: 70.40 },
-                        { rank: 8, display: "DNS (初賽 1:09.48)", val: null, prelimVal: 69.48 }
+                        { rank: 6, display: "1:08.57", val: 68.57 },
+                        { rank: 7, display: "1:09.69", val: 69.69 },
+                        { rank: 8, display: "DNS (初賽 1:10.40)", val: null, prelimVal: 70.40 }
                     ],
                     B: [
                         { rank: 1, display: "1:04.49", val: 64.49 },
-                        { rank: 2, display: "1:07.77", val: 67.77 },
+                        { rank: 2, display: "1:09.47", val: 69.47 },
                         { rank: 3, display: "1:08.61", val: 68.61 },
                         { rank: 4, display: "1:08.94", val: 68.94 },
-                        { rank: 5, display: "1:09.04", val: 69.04 },
+                        { rank: 5, display: "1:10.16", val: 70.16 },
                         { rank: 6, display: "1:09.47", val: 69.47 },
                         { rank: 7, display: "1:11.04", val: 71.04 },
                         { rank: 8, display: "1:20.83", val: 80.83 }
@@ -1219,10 +1216,149 @@
                         { rank: 2, display: "1:06.52", val: 66.52 },
                         { rank: 3, display: "1:08.57", val: 68.57 },
                         { rank: 4, display: "1:10.45", val: 70.45 },
-                        { rank: 5, display: "1:10.94", val: 70.94 },
+                        { rank: 5, display: "1:10.74", val: 70.74 },
                         { rank: 6, display: "1:14.12", val: 74.12 },
                         { rank: 7, display: "1:15.24", val: 75.24 },
                         { rank: 8, display: "1:16.26", val: 76.26 }
+                    ]
+                }
+            },
+            "hurdles": {
+                name: "100米/110米跨欄",
+                unit: "秒",
+                type: "time",
+                getEventTitle: (gender, grade) => (gender === "M" && grade === "A") ? "110米欄" : "100米欄",
+                M: {
+                    A: [
+                        { rank: 1, display: "14.13", val: 14.13 },
+                        { rank: 2, display: "14.65", val: 14.65 },
+                        { rank: 3, display: "15.60", val: 15.60 },
+                        { rank: 4, display: "16.20", val: 16.20 },
+                        { rank: 5, display: "17.95", val: 17.95 },
+                        { rank: 6, display: "18.65", val: 18.65 },
+                        { rank: 7, display: "18.70", val: 18.70 },
+                        { rank: 8, display: "DQ (初賽 14.25)", val: null, prelimVal: 14.25 }
+                    ],
+                    B: [
+                        { rank: 1, display: "13.65", val: 13.65 },
+                        { rank: 2, display: "13.66", val: 13.66 },
+                        { rank: 3, display: "15.00", val: 15.00 },
+                        { rank: 4, display: "15.68", val: 15.68 },
+                        { rank: 5, display: "15.80", val: 15.80 },
+                        { rank: 6, display: "16.12", val: 16.12 },
+                        { rank: 7, display: "16.19", val: 16.19 },
+                        { rank: 8, display: "18.40", val: 18.40 }
+                    ],
+                    C: [
+                        { rank: 1, display: "15.35", val: 15.35 },
+                        { rank: 2, display: "16.17", val: 16.17 },
+                        { rank: 3, display: "16.38", val: 16.38 },
+                        { rank: 4, display: "16.43", val: 16.43 },
+                        { rank: 5, display: "16.65", val: 16.65 },
+                        { rank: 6, display: "17.48", val: 17.48 },
+                        { rank: 7, display: "18.28", val: 18.28 },
+                        { rank: 8, display: "19.42", val: 19.42 }
+                    ]
+                },
+                F: {
+                    A: [
+                        { rank: 1, display: "16.97", val: 16.97 },
+                        { rank: 2, display: "17.47", val: 17.47 },
+                        { rank: 3, display: "17.60", val: 17.60 },
+                        { rank: 4, display: "17.85", val: 17.85 },
+                        { rank: 5, display: "18.02", val: 18.02 },
+                        { rank: 6, display: "18.59", val: 18.59 },
+                        { rank: 7, display: "22.14", val: 22.14 },
+                        { rank: 8, display: "24.99", val: 24.99 }
+                    ],
+                    B: [
+                        { rank: 1, display: "16.63", val: 16.63 },
+                        { rank: 2, display: "18.87", val: 18.87 },
+                        { rank: 3, display: "19.18", val: 19.18 },
+                        { rank: 4, display: "19.38", val: 19.38 },
+                        { rank: 5, display: "19.58", val: 19.58 },
+                        { rank: 6, display: "19.67", val: 19.67 },
+                        { rank: 7, display: "19.78", val: 19.78 },
+                        { rank: 8, display: "20.78", val: 20.78 }
+                    ],
+                    C: [
+                        { rank: 1, display: "16.91", val: 16.91 },
+                        { rank: 2, display: "17.48", val: 17.48 },
+                        { rank: 3, display: "17.80", val: 17.80 },
+                        { rank: 4, display: "18.70", val: 18.70 },
+                        { rank: 5, display: "19.85", val: 19.85 },
+                        { rank: 6, display: "20.80", val: 20.80 },
+                        { rank: 7, display: "21.15", val: 21.15 },
+                        { rank: 8, display: "21.28", val: 21.28 }
+                    ]
+                }
+            },
+            "hj": {
+                name: "跳高",
+                unit: "米 (m)",
+                type: "distance",
+                M: {
+                    A: [
+                        { rank: 1, display: "1.90", val: 1.90 },
+                        { rank: 2, display: "1.75", val: 1.75 },
+                        { rank: 3, display: "1.70", val: 1.70, note: "並列第 3 名" },
+                        { rank: 3, display: "1.70", val: 1.70, note: "並列第 3 名" },
+                        { rank: 5, display: "1.70", val: 1.70 },
+                        { rank: 6, display: "1.65", val: 1.65 },
+                        { rank: 7, display: "1.65", val: 1.65 },
+                        { rank: 8, display: "1.65", val: 1.65 }
+                    ],
+                    B: [
+                        { rank: 1, display: "1.74", val: 1.74 },
+                        { rank: 2, display: "1.74", val: 1.74 },
+                        { rank: 3, display: "1.68", val: 1.68 },
+                        { rank: 4, display: "1.60", val: 1.60 },
+                        { rank: 5, display: "1.60", val: 1.60, note: "並列第 5 名" },
+                        { rank: 5, display: "1.60", val: 1.60, note: "並列第 5 名" },
+                        { rank: 5, display: "1.60", val: 1.60, note: "並列第 5 名" },
+                        { rank: 8, display: "1.55", val: 1.55 }
+                    ],
+                    C: [
+                        { rank: 1, display: "1.46", val: 1.46 },
+                        { rank: 2, display: "1.43", val: 1.43 },
+                        { rank: 3, display: "1.40", val: 1.40 },
+                        { rank: 4, display: "1.35", val: 1.35 },
+                        { rank: 5, display: "1.35", val: 1.35 },
+                        { rank: 6, display: "1.35", val: 1.35 },
+                        { rank: 7, display: "1.30", val: 1.30 },
+                        { rank: 8, display: "1.30", val: 1.30 }
+                    ]
+                },
+                F: {
+                    A: [
+                        { rank: 1, display: "1.53", val: 1.53 },
+                        { rank: 2, display: "1.44", val: 1.44 },
+                        { rank: 3, display: "1.41", val: 1.41 },
+                        { rank: 4, display: "1.35", val: 1.35 },
+                        { rank: 5, display: "1.30", val: 1.30 },
+                        { rank: 6, display: "1.25", val: 1.25 },
+                        { rank: 7, display: "1.25", val: 1.25, note: "並列第 7 名" },
+                        { rank: 7, display: "1.25", val: 1.25, note: "並列第 7 名" }
+                    ],
+                    B: [
+                        { rank: 1, display: "1.44", val: 1.44 },
+                        { rank: 2, display: "1.35", val: 1.35 },
+                        { rank: 3, display: "1.35", val: 1.35 },
+                        { rank: 4, display: "1.30", val: 1.30 },
+                        { rank: 5, display: "1.30", val: 1.30 },
+                        { rank: 6, display: "1.30", val: 1.30 },
+                        { rank: 7, display: "1.30", val: 1.30, note: "並列第 7 名" },
+                        { rank: 7, display: "1.30", val: 1.30, note: "並列第 7 名" }
+                    ],
+                    C: [
+                        { rank: 1, display: "1.33", val: 1.33 },
+                        { rank: 2, display: "1.30", val: 1.30 },
+                        { rank: 3, display: "1.30", val: 1.30 },
+                        { rank: 4, display: "1.25", val: 1.25 },
+                        { rank: 5, display: "1.25", val: 1.25 },
+                        { rank: 6, display: "1.20", val: 1.20 },
+                        { rank: 7, display: "1.20", val: 1.20 },
+                        { rank: 8, display: "1.15", val: 1.15 }
                     ]
                 }
             },
@@ -1294,12 +1430,45 @@
                         { rank: 8, display: "3.70", val: 3.70 }
                     ]
                 }
+            },
+            "tj": {
+                name: "三級跳",
+                unit: "米 (m)",
+                type: "distance",
+                M: {
+                    A: [
+                        { rank: 1, display: "13.28", val: 13.28 },
+                        { rank: 2, display: "13.27", val: 13.27 },
+                        { rank: 3, display: "12.10", val: 12.10 },
+                        { rank: 4, display: "12.09", val: 12.09 },
+                        { rank: 5, display: "12.02", val: 12.02 },
+                        { rank: 6, display: "11.96", val: 11.96 },
+                        { rank: 7, display: "11.68", val: 11.68 },
+                        { rank: 8, display: "11.47", val: 11.47 }
+                    ],
+                    B: [
+                        { rank: 1, display: "12.50", val: 12.50 },
+                        { rank: 2, display: "12.30", val: 12.30 },
+                        { rank: 3, display: "11.59", val: 11.59 },
+                        { rank: 4, display: "11.40", val: 11.40 },
+                        { rank: 5, display: "11.13", val: 11.13 },
+                        { rank: 6, display: "10.46", val: 10.46 },
+                        { rank: 7, display: "10.45", val: 10.45 },
+                        { rank: 8, display: "10.36", val: 10.36 }
+                    ],
+                    C: [] // 學界丙組不設三級跳項目
+                },
+                F: {
+                    A: [], // 學界女子組不設三級跳項目
+                    B: [],
+                    C: []
+                }
             }
         };
 
         /**
          * 2025-2026年度中國香港學界體育聯會屯門區中學分會校際田徑比賽官方決賽成績
-         * 嚴格依據提供之 2526_TM_AT_Result.pdf 建立
+         * 嚴格依據提供之 2526_TM_AT_Result.pdf 及 2526_TM_AT_Result_2.pdf 建立
          */
         const TM_RESULTS_2526 = {
             "100m": {
@@ -1509,6 +1678,145 @@
                     ]
                 }
             },
+            "hurdles": {
+                name: "100米/110米跨欄",
+                unit: "秒",
+                type: "time",
+                getEventTitle: (gender, grade) => (gender === "M" && grade === "A") ? "110米欄" : "100米欄",
+                M: {
+                    A: [
+                        { rank: 1, display: "14.62", val: 14.62 },
+                        { rank: 2, display: "15.37", val: 15.37 },
+                        { rank: 3, display: "15.47", val: 15.47 },
+                        { rank: 4, display: "16.42", val: 16.42 },
+                        { rank: 5, display: "16.73", val: 16.73 },
+                        { rank: 6, display: "16.92", val: 16.92 },
+                        { rank: 7, display: "18.22", val: 18.22 },
+                        { rank: 8, display: "18.25", val: 18.25 }
+                    ],
+                    B: [
+                        { rank: 1, display: "15.23", val: 15.23 },
+                        { rank: 2, display: "16.98", val: 16.98 },
+                        { rank: 3, display: "17.11", val: 17.11 },
+                        { rank: 4, display: "17.84", val: 17.84 },
+                        { rank: 5, display: "18.48", val: 18.48 },
+                        { rank: 6, display: "18.54", val: 18.54 },
+                        { rank: 7, display: "18.83", val: 18.83 },
+                        { rank: 8, display: "18.84", val: 18.84 }
+                    ],
+                    C: [
+                        { rank: 1, display: "16.67", val: 16.67 },
+                        { rank: 2, display: "17.05", val: 17.05 },
+                        { rank: 3, display: "17.94", val: 17.94 },
+                        { rank: 4, display: "18.19", val: 18.19 },
+                        { rank: 5, display: "19.27", val: 19.27 },
+                        { rank: 6, display: "19.69", val: 19.69 },
+                        { rank: 7, display: "19.74", val: 19.74 },
+                        { rank: 8, display: "21.60", val: 21.60 }
+                    ]
+                },
+                F: {
+                    A: [
+                        { rank: 1, display: "16.19", val: 16.19 },
+                        { rank: 2, display: "17.67", val: 17.67 },
+                        { rank: 3, display: "17.81", val: 17.81 },
+                        { rank: 4, display: "17.92", val: 17.92 },
+                        { rank: 5, display: "18.44", val: 18.44 },
+                        { rank: 6, display: "18.79", val: 18.79 },
+                        { rank: 7, display: "18.89", val: 18.89 },
+                        { rank: 8, display: "19.13", val: 19.13 }
+                    ],
+                    B: [
+                        { rank: 1, display: "16.79", val: 16.79 },
+                        { rank: 2, display: "17.24", val: 17.24 },
+                        { rank: 3, display: "17.66", val: 17.66 },
+                        { rank: 4, display: "18.46", val: 18.46 },
+                        { rank: 5, display: "19.31", val: 19.31 },
+                        { rank: 6, display: "19.44", val: 19.44 },
+                        { rank: 7, display: "19.59", val: 19.59 },
+                        { rank: 8, display: "20.28", val: 20.28 }
+                    ],
+                    C: [
+                        { rank: 1, display: "18.95", val: 18.95 },
+                        { rank: 2, display: "19.00", val: 19.00 },
+                        { rank: 3, display: "19.05", val: 19.05 },
+                        { rank: 4, display: "19.43", val: 19.43 },
+                        { rank: 5, display: "20.00", val: 20.00 },
+                        { rank: 6, display: "20.02", val: 20.02 },
+                        { rank: 7, display: "21.42", val: 21.42 },
+                        { rank: 8, display: "23.16", val: 23.16 }
+                    ]
+                }
+            },
+            "hj": {
+                name: "跳高",
+                unit: "米 (m)",
+                type: "distance",
+                M: {
+                    A: [
+                        { rank: 1, display: "1.85", val: 1.85 },
+                        { rank: 2, display: "1.75", val: 1.75 },
+                        { rank: 3, display: "1.70", val: 1.70 },
+                        { rank: 4, display: "1.70", val: 1.70 },
+                        { rank: 5, display: "1.65", val: 1.65 },
+                        { rank: 6, display: "1.60", val: 1.60 },
+                        { rank: 7, display: "1.60", val: 1.60 },
+                        { rank: 8, display: "1.60", val: 1.60 }
+                    ],
+                    B: [
+                        { rank: 1, display: "1.65", val: 1.65 },
+                        { rank: 2, display: "1.65", val: 1.65 },
+                        { rank: 3, display: "1.65", val: 1.65 },
+                        { rank: 4, display: "1.60", val: 1.60 },
+                        { rank: 5, display: "1.50", val: 1.50, note: "並列第 5 名" },
+                        { rank: 5, display: "1.50", val: 1.50, note: "並列第 5 名" },
+                        { rank: 5, display: "1.50", val: 1.50, note: "並列第 5 名" },
+                        { rank: 8, display: "1.50", val: 1.50 }
+                    ],
+                    C: [
+                        { rank: 1, display: "1.60", val: 1.60 },
+                        { rank: 2, display: "1.55", val: 1.55 },
+                        { rank: 3, display: "1.55", val: 1.55 },
+                        { rank: 4, display: "1.50", val: 1.50 },
+                        { rank: 5, display: "1.50", val: 1.50 },
+                        { rank: 6, display: "1.45", val: 1.45 },
+                        { rank: 7, display: "1.45", val: 1.45 },
+                        { rank: 8, display: "1.40", val: 1.40 }
+                    ]
+                },
+                F: {
+                    A: [
+                        { rank: 1, display: "1.48", val: 1.48 },
+                        { rank: 2, display: "1.45", val: 1.45 },
+                        { rank: 3, display: "1.40", val: 1.40 },
+                        { rank: 4, display: "1.30", val: 1.30, note: "並列第 4 名" },
+                        { rank: 4, display: "1.30", val: 1.30, note: "並列第 4 名" },
+                        { rank: 6, display: "1.30", val: 1.30 },
+                        { rank: 7, display: "1.25", val: 1.25 },
+                        { rank: 8, display: "1.25", val: 1.25 }
+                    ],
+                    B: [
+                        { rank: 1, display: "1.50", val: 1.50 },
+                        { rank: 2, display: "1.40", val: 1.40 },
+                        { rank: 3, display: "1.35", val: 1.35 },
+                        { rank: 4, display: "1.30", val: 1.30 },
+                        { rank: 5, display: "1.25", val: 1.25 },
+                        { rank: 6, display: "1.20", val: 1.20, note: "並列第 6 名" },
+                        { rank: 6, display: "1.20", val: 1.20, note: "並列第 6 名" },
+                        { rank: 8, display: "1.20", val: 1.20, note: "並列第 8 名" }
+                    ],
+                    C: [
+                        { rank: 1, display: "1.40", val: 1.40 },
+                        { rank: 2, display: "1.35", val: 1.35 },
+                        { rank: 3, display: "1.35", val: 1.35 },
+                        { rank: 4, display: "1.25", val: 1.25 },
+                        { rank: 5, display: "1.25", val: 1.25 },
+                        { rank: 6, display: "1.25", val: 1.25 },
+                        { rank: 7, display: "1.25", val: 1.25 },
+                        { rank: 8, display: "1.20", val: 1.20, note: "並列第 8 名" }
+                    ]
+                }
+            },
             "lj": {
                 name: "跳遠",
                 unit: "米 (m)",
@@ -1577,6 +1885,39 @@
                         { rank: 8, display: "3.59", val: 3.59 }
                     ]
                 }
+            },
+            "tj": {
+                name: "三級跳",
+                unit: "米 (m)",
+                type: "distance",
+                M: {
+                    A: [
+                        { rank: 1, display: "12.40", val: 12.40 },
+                        { rank: 2, display: "12.09", val: 12.09 },
+                        { rank: 3, display: "12.05", val: 12.05 },
+                        { rank: 4, display: "11.82", val: 11.82 },
+                        { rank: 5, display: "11.59", val: 11.59 },
+                        { rank: 6, display: "11.44", val: 11.44 },
+                        { rank: 7, display: "11.24", val: 11.24 },
+                        { rank: 8, display: "11.08", val: 11.08 }
+                    ],
+                    B: [
+                        { rank: 1, display: "11.43", val: 11.43 },
+                        { rank: 2, display: "10.78", val: 10.78 },
+                        { rank: 3, display: "10.71", val: 10.71 },
+                        { rank: 4, display: "10.63", val: 10.63 },
+                        { rank: 5, display: "10.30", val: 10.30 },
+                        { rank: 6, display: "10.21", val: 10.21 },
+                        { rank: 7, display: "10.17", val: 10.17 },
+                        { rank: 8, display: "10.17", val: 10.17 }
+                    ],
+                    C: [] // 學界丙組不設三級跳項目
+                },
+                F: {
+                    A: [], // 學界女子組不設三級跳項目
+                    B: [],
+                    C: []
+                }
             }
         };
 
@@ -1608,6 +1949,14 @@
             B: "乙組",
             C: "丙組"
         };
+
+        // 輔助函式：取得顯示用項目名稱（處理男子甲組110米欄 vs 其他組別100米欄）
+        function getDisplayEventName(eventObj, gender, grade) {
+            if (typeof eventObj.getEventTitle === "function") {
+                return eventObj.getEventTitle(gender, grade);
+            }
+            return eventObj.name;
+        }
 
         // 支援解析秒數或分:秒格式 (例如 "1:02.50" -> 62.50)
         function parseScoreInput(rawStr) {
@@ -1693,21 +2042,22 @@
             const activeDataset = DISTRICT_RESULTS_MAP[currentState.district];
             const distName = districtNames[currentState.district];
             const eventObj = activeDataset[currentState.event];
-            const list = eventObj[currentState.gender][currentState.grade];
+            const list = eventObj[currentState.gender][currentState.grade] || [];
             const fullCategoryName = `${genderNames[currentState.gender]}${gradeNames[currentState.grade]}`;
-            const isSprint = eventObj.type === "time";
+            const displayEventName = getDisplayEventName(eventObj, currentState.gender, currentState.grade);
+            const isTrack = eventObj.type === "time";
 
-            tableTitle.textContent = `${distName}區｜${fullCategoryName} — ${eventObj.name} 決賽成績指標`;
+            tableTitle.textContent = `${distName}區｜${fullCategoryName} — ${displayEventName} 決賽成績指標`;
             tableSubtitle.textContent = `2025-2026年度${distName}區中學校際田徑比賽官方決賽成績`;
             districtFootnoteSource.textContent = `* 資料源自 2025-2026 年度中國香港學界體育聯會${distName}區中學分會校際田徑比賽官方成績公佈。`;
 
             analyzerHeaderTitle.textContent = `距離${distName}學界頭 8 名還有多遠？`;
             analyzerHeaderSubtitle.textContent = `即時差距分析器｜輸入你目前的個人成績，對比${distName}學界決賽標準`;
 
-            tableUnitBadge.textContent = isSprint ? `單位：${eventObj.unit}｜人手計時成績*` : `單位：${eventObj.unit}`;
-            analyzerCurrentLabel.textContent = isSprint ? `${distName}區 ${fullCategoryName} ${eventObj.name} (人手計時*)` : `${distName}區 ${fullCategoryName} ${eventObj.name}`;
+            tableUnitBadge.textContent = isTrack ? `單位：${eventObj.unit}｜人手計時成績*` : `單位：${eventObj.unit}`;
+            analyzerCurrentLabel.textContent = isTrack ? `${distName}區 ${fullCategoryName} ${displayEventName} (人手計時*)` : `${distName}區 ${fullCategoryName} ${displayEventName}`;
 
-            if (isSprint) {
+            if (isTrack) {
                 ylHandtimeBanner.classList.remove('hidden');
                 ylFootnoteHandtime.classList.remove('hidden');
                 ylScoreColHeader.textContent = "決賽成績 (人手計時*)";
@@ -1718,20 +2068,38 @@
             }
 
             if (eventObj.type === "distance") {
-                inputLabel.textContent = "請輸入你的個人跳遠成績（米）：";
-                userScoreInput.placeholder = "例如：5.20";
-                inputHelper.textContent = "提示：請輸入米數（例如 5.20 代表 5米20）。";
+                const sampleVal = currentState.event === "hj" ? "1.65" : (currentState.event === "tj" ? "11.50" : "5.20");
+                inputLabel.textContent = `請輸入你的個人${displayEventName}成績（米）：`;
+                userScoreInput.placeholder = `例如：${sampleVal}`;
+                inputHelper.textContent = `提示：請輸入米數（例如 ${sampleVal} 代表 ${sampleVal.replace('.', '米')}）。`;
             } else if (currentState.event === "400m") {
                 inputLabel.textContent = "請輸入你的個人 400米 成績（秒 或 分:秒）：";
                 userScoreInput.placeholder = "例如：60.50 或 1:00.50";
-                inputHelper.textContent = `提示：可輸入總秒數（如 60.50）或分:秒格式（如 1:00.50）（${distName}學界短跑成績為人手計時成績*）。`;
+                inputHelper.textContent = `提示：可輸入總秒數（如 60.50）或分:秒格式（如 1:00.50）（${distName}學界徑賽成績為人手計時成績*）。`;
             } else {
-                inputLabel.textContent = `請輸入你的個人 ${eventObj.name} 成績（秒）：`;
-                userScoreInput.placeholder = currentState.event === "100m" ? "例如：12.30" : "例如：25.50";
-                inputHelper.textContent = `提示：請輸入秒數（${distName}學界短跑項目成績為人手計時成績*）。`;
+                const sampleVal = currentState.event === "100m" ? "12.30" : (currentState.event === "200m" ? "25.50" : "16.50");
+                inputLabel.textContent = `請輸入你的個人 ${displayEventName} 成績（秒）：`;
+                userScoreInput.placeholder = `例如：${sampleVal}`;
+                inputHelper.textContent = `提示：請輸入秒數（${distName}學界徑賽項目成績為人手計時成績*）。`;
             }
 
             benchmarkTbody.innerHTML = "";
+
+            // 若該組別不設此項目（例如學界女子組或男子丙組三級跳）
+            if (list.length === 0) {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td colspan="3" class="py-10 px-6 text-center text-slate-500">
+                        <i class="fa-solid fa-circle-info text-orange text-xl mb-2 block"></i>
+                        <p class="font-bold text-navy text-base">2025-2026 年度${distName}區學界「${fullCategoryName}」不設${displayEventName}項目</p>
+                        <p class="text-xs text-slate-500 mt-1">請選擇男子甲組或男子乙組查看學界三級跳官方成績指標。</p>
+                    </td>
+                `;
+                benchmarkTbody.appendChild(tr);
+                analysisMetrics.classList.add('hidden');
+                analysisStatus.innerHTML = `<span class="text-slate-600">學界「${fullCategoryName}」不設${displayEventName}項目，請切換至男子甲組或乙組進行分析。</span>`;
+                return;
+            }
 
             list.forEach((item, idx) => {
                 const tr = document.createElement('tr');
@@ -1751,7 +2119,7 @@
                     roleText = "銅牌成績指標";
                 } else if (idx === 7) {
                     tr.className = "bg-slate-50/80";
-                    badgeHtml = `<span class="inline-block bg-navy text-white text-xs font-bold px-2.5 py-1 rounded-md">第 8 名</span>`;
+                    badgeHtml = `<span class="inline-block bg-navy text-white text-xs font-bold px-2.5 py-1 rounded-md">第 ${item.rank} 名</span>`;
                     roleText = "決賽成績門檻";
                 } else {
                     badgeHtml = `<span class="inline-block bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-1 rounded-md">第 ${item.rank} 名</span>`;
@@ -1786,18 +2154,25 @@
 
         // 執行本地學界即時差距分析
         function runGapAnalysis() {
+            const activeDataset = DISTRICT_RESULTS_MAP[currentState.district];
+            const distName = districtNames[currentState.district];
+            const eventObj = activeDataset[currentState.event];
+            const list = eventObj[currentState.gender][currentState.grade] || [];
+            const displayEventName = getDisplayEventName(eventObj, currentState.gender, currentState.grade);
+            const fullCategoryName = `${distName}區${genderNames[currentState.gender]}${gradeNames[currentState.grade]} ${displayEventName}`;
+
+            if (list.length === 0) {
+                analysisMetrics.classList.add('hidden');
+                analysisStatus.innerHTML = `<span class="text-slate-600">此組別不設${displayEventName}項目，無法進行差距分析。</span>`;
+                return;
+            }
+
             const rawVal = parseScoreInput(userScoreInput.value);
             if (isNaN(rawVal) || rawVal <= 0) {
                 analysisMetrics.classList.add('hidden');
                 analysisStatus.innerHTML = `<span class="text-red-600"><i class="fa-solid fa-circle-exclamation mr-1"></i>請輸入有效的正數成績數值。</span>`;
                 return;
             }
-
-            const activeDataset = DISTRICT_RESULTS_MAP[currentState.district];
-            const distName = districtNames[currentState.district];
-            const eventObj = activeDataset[currentState.event];
-            const list = eventObj[currentState.gender][currentState.grade];
-            const fullCategoryName = `${distName}區${genderNames[currentState.gender]}${gradeNames[currentState.grade]} ${eventObj.name}`;
 
             const goldItem = list[0];
             // 由第 8 名往前尋找最後一名有效決賽完賽成績（處理決賽第 8 名或第 7、8 名為 DNS/DQ 的情況）
@@ -1858,7 +2233,7 @@
                 }
 
             } else {
-                // 跳遠：距離愈遠愈好
+                // 跳高、跳遠、三級跳：距離/高度愈遠愈高愈好
                 const diffToTop8 = +(thresholdVal - rawVal).toFixed(2);
                 const diffToGold = +(goldItem.val - rawVal).toFixed(2);
 
@@ -1937,139 +2312,438 @@
         });
 
         /**
-         * 2026年度全香港 U20 田徑排名官方數據 (Hong Kong Ranking U20)
-         * 嚴格依據提供之 20261103-M-U20.pdf 及 20261031-W-U20.pdf 建立（第 1 名至第 10 名）
+         * 2026年度全香港 U20 及 U18 田徑排名官方數據 (Hong Kong Ranking U20 / U18)
+         * 嚴格依據提供之 20261109-M-U20_2.pdf、20261109-W-U20_2.pdf、20261109-M-U18_2.pdf、20261109-W-U18_2.pdf 建立
          */
-        const HK_U20_RANKINGS_2026 = {
-            "100m": {
-                name: "100米",
-                unit: "秒 (s)",
-                type: "time",
-                M: [
-                    { rank: 1, display: "10.29", val: 10.29 },
-                    { rank: 2, display: "10.33", val: 10.33 },
-                    { rank: 3, display: "10.34", val: 10.34 },
-                    { rank: 4, display: "10.44", val: 10.44 },
-                    { rank: 5, display: "10.67", val: 10.67 },
-                    { rank: 6, display: "10.71", val: 10.71 },
-                    { rank: 7, display: "10.74", val: 10.74 },
-                    { rank: 8, display: "10.77", val: 10.77, note: "並列第 8 名" },
-                    { rank: 8, display: "10.77", val: 10.77, note: "並列第 8 名" },
-                    { rank: 10, display: "10.78", val: 10.78, note: "並列第 10 名" }
-                ],
-                F: [
-                    { rank: 1, display: "11.79", val: 11.79 },
-                    { rank: 2, display: "11.88", val: 11.88 },
-                    { rank: 3, display: "12.03", val: 12.03 },
-                    { rank: 4, display: "12.06", val: 12.06, note: "並列第 4 名" },
-                    { rank: 4, display: "12.06", val: 12.06, note: "並列第 4 名" },
-                    { rank: 6, display: "12.14", val: 12.14 },
-                    { rank: 7, display: "12.18", val: 12.18 },
-                    { rank: 8, display: "12.19", val: 12.19 },
-                    { rank: 9, display: "12.21", val: 12.21 },
-                    { rank: 10, display: "12.27", val: 12.27 }
-                ]
+        const HK_JUNIOR_RANKINGS_2026 = {
+            U20: {
+                "100m": {
+                    name: "100米",
+                    unit: "秒 (s)",
+                    type: "time",
+                    M: [
+                        { rank: 1, display: "10.29", val: 10.29 },
+                        { rank: 2, display: "10.33", val: 10.33 },
+                        { rank: 3, display: "10.34", val: 10.34 },
+                        { rank: 4, display: "10.44", val: 10.44 },
+                        { rank: 5, display: "10.67", val: 10.67 },
+                        { rank: 6, display: "10.71", val: 10.71 },
+                        { rank: 7, display: "10.74", val: 10.74 },
+                        { rank: 8, display: "10.77", val: 10.77, note: "並列第 8 名" },
+                        { rank: 8, display: "10.77", val: 10.77, note: "並列第 8 名" },
+                        { rank: 10, display: "10.78", val: 10.78, note: "並列第 10 名" }
+                    ],
+                    F: [
+                        { rank: 1, display: "11.79", val: 11.79 },
+                        { rank: 2, display: "11.88", val: 11.88 },
+                        { rank: 3, display: "12.03", val: 12.03 },
+                        { rank: 4, display: "12.06", val: 12.06, note: "並列第 4 名" },
+                        { rank: 4, display: "12.06", val: 12.06, note: "並列第 4 名" },
+                        { rank: 6, display: "12.14", val: 12.14 },
+                        { rank: 7, display: "12.18", val: 12.18 },
+                        { rank: 8, display: "12.19", val: 12.19 },
+                        { rank: 9, display: "12.21", val: 12.21 },
+                        { rank: 10, display: "12.27", val: 12.27 }
+                    ]
+                },
+                "200m": {
+                    name: "200米",
+                    unit: "秒 (s)",
+                    type: "time",
+                    M: [
+                        { rank: 1, display: "20.86", val: 20.86 },
+                        { rank: 2, display: "21.13", val: 21.13 },
+                        { rank: 3, display: "21.27", val: 21.27 },
+                        { rank: 4, display: "21.55", val: 21.55 },
+                        { rank: 5, display: "21.79", val: 21.79 },
+                        { rank: 6, display: "21.82", val: 21.82 },
+                        { rank: 7, display: "21.84", val: 21.84, note: "並列第 7 名" },
+                        { rank: 7, display: "21.84", val: 21.84, note: "並列第 7 名" },
+                        { rank: 9, display: "21.94", val: 21.94 },
+                        { rank: 10, display: "21.98", val: 21.98 }
+                    ],
+                    F: [
+                        { rank: 1, display: "24.15", val: 24.15 },
+                        { rank: 2, display: "24.44", val: 24.44 },
+                        { rank: 3, display: "24.65", val: 24.65 },
+                        { rank: 4, display: "24.69", val: 24.69 },
+                        { rank: 5, display: "24.83", val: 24.83 },
+                        { rank: 6, display: "24.87", val: 24.87 },
+                        { rank: 7, display: "25.12", val: 25.12 },
+                        { rank: 8, display: "25.29", val: 25.29 },
+                        { rank: 9, display: "25.38", val: 25.38 },
+                        { rank: 10, display: "25.61", val: 25.61 }
+                    ]
+                },
+                "400m": {
+                    name: "400米",
+                    unit: "秒 (s)",
+                    type: "time",
+                    M: [
+                        { rank: 1, display: "47.75", val: 47.75 },
+                        { rank: 2, display: "48.74", val: 48.74 },
+                        { rank: 3, display: "49.09", val: 49.09 },
+                        { rank: 4, display: "49.13", val: 49.13 },
+                        { rank: 5, display: "49.21", val: 49.21 },
+                        { rank: 6, display: "49.27", val: 49.27 },
+                        { rank: 7, display: "49.79", val: 49.79 },
+                        { rank: 8, display: "49.99", val: 49.99 },
+                        { rank: 9, display: "50.01", val: 50.01 },
+                        { rank: 10, display: "50.19", val: 50.19 }
+                    ],
+                    F: [
+                        { rank: 1, display: "55.32", val: 55.32 },
+                        { rank: 2, display: "56.01", val: 56.01 },
+                        { rank: 3, display: "57.00", val: 57.00 },
+                        { rank: 4, display: "57.07", val: 57.07 },
+                        { rank: 5, display: "57.22", val: 57.22 },
+                        { rank: 6, display: "57.32", val: 57.32 },
+                        { rank: 7, display: "58.24", val: 58.24 },
+                        { rank: 8, display: "58.50", val: 58.50 },
+                        { rank: 9, display: "58.93", val: 58.93 },
+                        { rank: 10, display: "59.17", val: 59.17 }
+                    ]
+                },
+                "hurdles": {
+                    name: "100米/110米跨欄",
+                    unit: "秒 (s)",
+                    type: "time",
+                    getEventTitle: (gender) => gender === "M" ? "110米欄 (0.991m)" : "100米欄 (0.838m)",
+                    M: [
+                        { rank: 1, display: "13.83", val: 13.83, note: "並列第 1 名" },
+                        { rank: 1, display: "13.83", val: 13.83, note: "並列第 1 名" },
+                        { rank: 3, display: "14.07", val: 14.07 },
+                        { rank: 4, display: "14.14", val: 14.14 },
+                        { rank: 5, display: "14.17", val: 14.17 },
+                        { rank: 6, display: "14.32", val: 14.32 },
+                        { rank: 7, display: "14.43", val: 14.43 },
+                        { rank: 8, display: "14.50", val: 14.50 },
+                        { rank: 9, display: "14.70", val: 14.70 },
+                        { rank: 10, display: "14.76", val: 14.76 }
+                    ],
+                    F: [
+                        { rank: 1, display: "14.58", val: 14.58 },
+                        { rank: 2, display: "14.70", val: 14.70 },
+                        { rank: 3, display: "15.62", val: 15.62 },
+                        { rank: 4, display: "15.64", val: 15.64 },
+                        { rank: 5, display: "15.84", val: 15.84 },
+                        { rank: 6, display: "16.10", val: 16.10 },
+                        { rank: 7, display: "16.21", val: 16.21 },
+                        { rank: 8, display: "16.25", val: 16.25 },
+                        { rank: 9, display: "16.68", val: 16.68 },
+                        { rank: 10, display: "16.95", val: 16.95 }
+                    ]
+                },
+                "hj": {
+                    name: "跳高",
+                    unit: "米 (m)",
+                    type: "distance",
+                    M: [
+                        { rank: 1, display: "2.10", val: 2.10 },
+                        { rank: 2, display: "2.05", val: 2.05 },
+                        { rank: 3, display: "2.00", val: 2.00, note: "並列第 3 名" },
+                        { rank: 3, display: "2.00", val: 2.00, note: "並列第 3 名" },
+                        { rank: 5, display: "1.99", val: 1.99 },
+                        { rank: 6, display: "1.97", val: 1.97 },
+                        { rank: 7, display: "1.93", val: 1.93, note: "並列第 7 名" },
+                        { rank: 7, display: "1.93", val: 1.93, note: "並列第 7 名" },
+                        { rank: 9, display: "1.91", val: 1.91, note: "並列第 9 名" },
+                        { rank: 9, display: "1.91", val: 1.91, note: "並列第 9 名" }
+                    ],
+                    F: [
+                        { rank: 1, display: "1.68", val: 1.68 },
+                        { rank: 2, display: "1.65", val: 1.65 },
+                        { rank: 3, display: "1.63", val: 1.63 },
+                        { rank: 4, display: "1.61", val: 1.61 },
+                        { rank: 5, display: "1.60", val: 1.60 },
+                        { rank: 6, display: "1.59", val: 1.59, note: "並列第 6 名" },
+                        { rank: 6, display: "1.59", val: 1.59, note: "並列第 6 名" },
+                        { rank: 6, display: "1.59", val: 1.59, note: "並列第 6 名" },
+                        { rank: 9, display: "1.57", val: 1.57 },
+                        { rank: 10, display: "1.56", val: 1.56, note: "並列第 10 名" }
+                    ]
+                },
+                "lj": {
+                    name: "跳遠",
+                    unit: "米 (m)",
+                    type: "distance",
+                    M: [
+                        { rank: 1, display: "7.46", val: 7.46 },
+                        { rank: 2, display: "7.45", val: 7.45 },
+                        { rank: 3, display: "7.19", val: 7.19 },
+                        { rank: 4, display: "7.10", val: 7.10 },
+                        { rank: 5, display: "7.09", val: 7.09 },
+                        { rank: 6, display: "7.03", val: 7.03 },
+                        { rank: 7, display: "7.02", val: 7.02 },
+                        { rank: 8, display: "6.98", val: 6.98, note: "並列第 8 名" },
+                        { rank: 8, display: "6.98", val: 6.98, note: "並列第 8 名" },
+                        { rank: 10, display: "6.91", val: 6.91 }
+                    ],
+                    F: [
+                        { rank: 1, display: "6.00", val: 6.00 },
+                        { rank: 2, display: "5.80", val: 5.80 },
+                        { rank: 3, display: "5.75", val: 5.75 },
+                        { rank: 4, display: "5.70", val: 5.70 },
+                        { rank: 5, display: "5.56", val: 5.56 },
+                        { rank: 6, display: "5.44", val: 5.44 },
+                        { rank: 7, display: "5.43", val: 5.43 },
+                        { rank: 8, display: "5.42", val: 5.42 },
+                        { rank: 9, display: "5.39", val: 5.39, note: "並列第 9 名" },
+                        { rank: 9, display: "5.39", val: 5.39, note: "並列第 9 名" }
+                    ]
+                },
+                "tj": {
+                    name: "三級跳",
+                    unit: "米 (m)",
+                    type: "distance",
+                    M: [
+                        { rank: 1, display: "15.67", val: 15.67 },
+                        { rank: 2, display: "15.10", val: 15.10 },
+                        { rank: 3, display: "14.92", val: 14.92 },
+                        { rank: 4, display: "14.28", val: 14.28 },
+                        { rank: 5, display: "14.23", val: 14.23 },
+                        { rank: 6, display: "14.11", val: 14.11 },
+                        { rank: 7, display: "13.98", val: 13.98 },
+                        { rank: 8, display: "13.95", val: 13.95 },
+                        { rank: 9, display: "13.89", val: 13.89 },
+                        { rank: 10, display: "13.79", val: 13.79 }
+                    ],
+                    F: [
+                        { rank: 1, display: "12.17", val: 12.17 },
+                        { rank: 2, display: "11.24", val: 11.24 },
+                        { rank: 3, display: "11.18", val: 11.18 },
+                        { rank: 4, display: "11.12", val: 11.12 },
+                        { rank: 5, display: "10.88", val: 10.88 },
+                        { rank: 6, display: "10.52", val: 10.52 },
+                        { rank: 7, display: "10.51", val: 10.51 },
+                        { rank: 8, display: "10.48", val: 10.48 },
+                        { rank: 9, display: "10.31", val: 10.31 },
+                        { rank: 10, display: "10.22", val: 10.22, note: "並列第 10 名" }
+                    ]
+                }
             },
-            "200m": {
-                name: "200米",
-                unit: "秒 (s)",
-                type: "time",
-                M: [
-                    { rank: 1, display: "20.85", val: 20.85 },
-                    { rank: 2, display: "21.13", val: 21.13 },
-                    { rank: 3, display: "21.27", val: 21.27 },
-                    { rank: 4, display: "21.55", val: 21.55 },
-                    { rank: 5, display: "21.79", val: 21.79 },
-                    { rank: 6, display: "21.82", val: 21.82 },
-                    { rank: 7, display: "21.84", val: 21.84, note: "並列第 7 名" },
-                    { rank: 7, display: "21.84", val: 21.84, note: "並列第 7 名" },
-                    { rank: 9, display: "21.94", val: 21.94 },
-                    { rank: 10, display: "21.98", val: 21.98 }
-                ],
-                F: [
-                    { rank: 1, display: "24.15", val: 24.15 },
-                    { rank: 2, display: "24.44", val: 24.44 },
-                    { rank: 3, display: "24.65", val: 24.65 },
-                    { rank: 4, display: "24.69", val: 24.69 },
-                    { rank: 5, display: "24.83", val: 24.83 },
-                    { rank: 6, display: "24.87", val: 24.87 },
-                    { rank: 7, display: "25.12", val: 25.12 },
-                    { rank: 8, display: "25.29", val: 25.29 },
-                    { rank: 9, display: "25.38", val: 25.38 },
-                    { rank: 10, display: "25.61", val: 25.61 }
-                ]
-            },
-            "400m": {
-                name: "400米",
-                unit: "秒 (s)",
-                type: "time",
-                M: [
-                    { rank: 1, display: "47.75", val: 47.75 },
-                    { rank: 2, display: "48.74", val: 48.74 },
-                    { rank: 3, display: "49.09", val: 49.09 },
-                    { rank: 4, display: "49.13", val: 49.13 },
-                    { rank: 5, display: "49.21", val: 49.21 },
-                    { rank: 6, display: "49.27", val: 49.27 },
-                    { rank: 7, display: "49.79", val: 49.79 },
-                    { rank: 8, display: "49.99", val: 49.99 },
-                    { rank: 9, display: "50.01", val: 50.01 },
-                    { rank: 10, display: "50.19", val: 50.19 }
-                ],
-                F: [
-                    { rank: 1, display: "55.32", val: 55.32 },
-                    { rank: 2, display: "56.01", val: 56.01 },
-                    { rank: 3, display: "57.00", val: 57.00 },
-                    { rank: 4, display: "57.07", val: 57.07 },
-                    { rank: 5, display: "57.22", val: 57.22 },
-                    { rank: 6, display: "57.32", val: 57.32 },
-                    { rank: 7, display: "58.24", val: 58.24 },
-                    { rank: 8, display: "58.50", val: 58.50 },
-                    { rank: 9, display: "58.93", val: 58.93 },
-                    { rank: 10, display: "59.17", val: 59.17 }
-                ]
-            },
-            "lj": {
-                name: "跳遠",
-                unit: "米 (m)",
-                type: "distance",
-                M: [
-                    { rank: 1, display: "7.46", val: 7.46 },
-                    { rank: 2, display: "7.45", val: 7.45 },
-                    { rank: 3, display: "7.19", val: 7.19 },
-                    { rank: 4, display: "7.10", val: 7.10 },
-                    { rank: 5, display: "7.09", val: 7.09 },
-                    { rank: 6, display: "7.03", val: 7.03 },
-                    { rank: 7, display: "7.02", val: 7.02 },
-                    { rank: 8, display: "6.98", val: 6.98, note: "並列第 8 名" },
-                    { rank: 8, display: "6.98", val: 6.98, note: "並列第 8 名" },
-                    { rank: 10, display: "6.91", val: 6.91 }
-                ],
-                F: [
-                    { rank: 1, display: "6.00", val: 6.00 },
-                    { rank: 2, display: "5.80", val: 5.80 },
-                    { rank: 3, display: "5.75", val: 5.75 },
-                    { rank: 4, display: "5.70", val: 5.70 },
-                    { rank: 5, display: "5.56", val: 5.56, note: "並列第 5 名" },
-                    { rank: 5, display: "5.56", val: 5.56, note: "並列第 5 名" },
-                    { rank: 7, display: "5.44", val: 5.44 },
-                    { rank: 8, display: "5.43", val: 5.43 },
-                    { rank: 9, display: "5.42", val: 5.42 },
-                    { rank: 10, display: "5.39", val: 5.39, note: "並列第 10 名" }
-                ]
+            U18: {
+                "100m": {
+                    name: "100米",
+                    unit: "秒 (s)",
+                    type: "time",
+                    M: [
+                        { rank: 1, display: "10.77", val: 10.77 },
+                        { rank: 2, display: "10.81", val: 10.81 },
+                        { rank: 3, display: "10.84", val: 10.84, note: "並列第 3 名" },
+                        { rank: 3, display: "10.84", val: 10.84, note: "並列第 3 名" },
+                        { rank: 5, display: "10.86", val: 10.86, note: "並列第 5 名" },
+                        { rank: 5, display: "10.86", val: 10.86, note: "並列第 5 名" },
+                        { rank: 7, display: "10.91", val: 10.91 },
+                        { rank: 8, display: "10.95", val: 10.95 },
+                        { rank: 9, display: "10.96", val: 10.96 },
+                        { rank: 10, display: "10.98", val: 10.98 }
+                    ],
+                    F: [
+                        { rank: 1, display: "12.06", val: 12.06, note: "並列第 1 名" },
+                        { rank: 1, display: "12.06", val: 12.06, note: "並列第 1 名" },
+                        { rank: 3, display: "12.19", val: 12.19 },
+                        { rank: 4, display: "12.21", val: 12.21 },
+                        { rank: 5, display: "12.27", val: 12.27 },
+                        { rank: 6, display: "12.28", val: 12.28 },
+                        { rank: 7, display: "12.32", val: 12.32, note: "並列第 7 名" },
+                        { rank: 7, display: "12.32", val: 12.32, note: "並列第 7 名" },
+                        { rank: 9, display: "12.40", val: 12.40 },
+                        { rank: 10, display: "12.44", val: 12.44 }
+                    ]
+                },
+                "200m": {
+                    name: "200米",
+                    unit: "秒 (s)",
+                    type: "time",
+                    M: [
+                        { rank: 1, display: "21.82", val: 21.82 },
+                        { rank: 2, display: "21.84", val: 21.84 },
+                        { rank: 3, display: "21.94", val: 21.94 },
+                        { rank: 4, display: "21.98", val: 21.98 },
+                        { rank: 5, display: "22.06", val: 22.06 },
+                        { rank: 6, display: "22.15", val: 22.15 },
+                        { rank: 7, display: "22.20", val: 22.20 },
+                        { rank: 8, display: "22.21", val: 22.21 },
+                        { rank: 9, display: "22.23", val: 22.23 },
+                        { rank: 10, display: "22.29", val: 22.29 }
+                    ],
+                    F: [
+                        { rank: 1, display: "24.69", val: 24.69 },
+                        { rank: 2, display: "24.87", val: 24.87 },
+                        { rank: 3, display: "25.29", val: 25.29 },
+                        { rank: 4, display: "25.38", val: 25.38 },
+                        { rank: 5, display: "25.61", val: 25.61 },
+                        { rank: 6, display: "25.64", val: 25.64 },
+                        { rank: 7, display: "25.67", val: 25.67 },
+                        { rank: 8, display: "25.69", val: 25.69 },
+                        { rank: 9, display: "25.78", val: 25.78 },
+                        { rank: 10, display: "25.89", val: 25.89, note: "並列第 10 名" }
+                    ]
+                },
+                "400m": {
+                    name: "400米",
+                    unit: "秒 (s)",
+                    type: "time",
+                    M: [
+                        { rank: 1, display: "48.74", val: 48.74 },
+                        { rank: 2, display: "49.13", val: 49.13 },
+                        { rank: 3, display: "50.24", val: 50.24 },
+                        { rank: 4, display: "50.57", val: 50.57 },
+                        { rank: 5, display: "50.74", val: 50.74 },
+                        { rank: 6, display: "50.78", val: 50.78 },
+                        { rank: 7, display: "51.20", val: 51.20 },
+                        { rank: 8, display: "51.29", val: 51.29 },
+                        { rank: 9, display: "51.38", val: 51.38 },
+                        { rank: 10, display: "51.79", val: 51.79 }
+                    ],
+                    F: [
+                        { rank: 1, display: "57.00", val: 57.00 },
+                        { rank: 2, display: "57.07", val: 57.07 },
+                        { rank: 3, display: "57.22", val: 57.22 },
+                        { rank: 4, display: "57.32", val: 57.32 },
+                        { rank: 5, display: "58.24", val: 58.24 },
+                        { rank: 6, display: "58.50", val: 58.50 },
+                        { rank: 7, display: "58.93", val: 58.93 },
+                        { rank: 8, display: "59.17", val: 59.17 },
+                        { rank: 9, display: "59.39", val: 59.39 },
+                        { rank: 10, display: "59.89", val: 59.89 }
+                    ]
+                },
+                "hurdles": {
+                    name: "100米/110米跨欄",
+                    unit: "秒 (s)",
+                    type: "time",
+                    getEventTitle: (gender) => gender === "M" ? "110米欄 (0.914m)" : "100米欄 (0.762m)",
+                    M: [
+                        { rank: 1, display: "13.78", val: 13.78 },
+                        { rank: 2, display: "14.06", val: 14.06 },
+                        { rank: 3, display: "14.23", val: 14.23 },
+                        { rank: 4, display: "14.35", val: 14.35 },
+                        { rank: 5, display: "14.41", val: 14.41 },
+                        { rank: 6, display: "14.47", val: 14.47 },
+                        { rank: 7, display: "14.54", val: 14.54 },
+                        { rank: 8, display: "14.60", val: 14.60 },
+                        { rank: 9, display: "14.67", val: 14.67 },
+                        { rank: 10, display: "14.70", val: 14.70, note: "並列第 10 名" }
+                    ],
+                    F: [
+                        { rank: 1, display: "14.52", val: 14.52 },
+                        { rank: 2, display: "14.57", val: 14.57 },
+                        { rank: 3, display: "14.81", val: 14.81 },
+                        { rank: 4, display: "15.01", val: 15.01 },
+                        { rank: 5, display: "15.05", val: 15.05 },
+                        { rank: 6, display: "15.16", val: 15.16 },
+                        { rank: 7, display: "15.19", val: 15.19 },
+                        { rank: 8, display: "15.26", val: 15.26 },
+                        { rank: 9, display: "15.48", val: 15.48 },
+                        { rank: 10, display: "15.63", val: 15.63 }
+                    ]
+                },
+                "hj": {
+                    name: "跳高",
+                    unit: "米 (m)",
+                    type: "distance",
+                    M: [
+                        { rank: 1, display: "2.00", val: 2.00, note: "並列第 1 名" },
+                        { rank: 1, display: "2.00", val: 2.00, note: "並列第 1 名" },
+                        { rank: 3, display: "1.97", val: 1.97 },
+                        { rank: 4, display: "1.93", val: 1.93 },
+                        { rank: 5, display: "1.91", val: 1.91, note: "並列第 5 名" },
+                        { rank: 5, display: "1.91", val: 1.91, note: "並列第 5 名" },
+                        { rank: 7, display: "1.90", val: 1.90 },
+                        { rank: 8, display: "1.88", val: 1.88 },
+                        { rank: 9, display: "1.87", val: 1.87, note: "並列第 9 名" },
+                        { rank: 9, display: "1.87", val: 1.87, note: "並列第 9 名" }
+                    ],
+                    F: [
+                        { rank: 1, display: "1.65", val: 1.65 },
+                        { rank: 2, display: "1.63", val: 1.63 },
+                        { rank: 3, display: "1.61", val: 1.61 },
+                        { rank: 4, display: "1.60", val: 1.60 },
+                        { rank: 5, display: "1.59", val: 1.59, note: "並列第 5 名" },
+                        { rank: 5, display: "1.59", val: 1.59, note: "並列第 5 名" },
+                        { rank: 5, display: "1.59", val: 1.59, note: "並列第 5 名" },
+                        { rank: 8, display: "1.57", val: 1.57 },
+                        { rank: 9, display: "1.56", val: 1.56, note: "並列第 9 名" },
+                        { rank: 9, display: "1.56", val: 1.56, note: "並列第 9 名" }
+                    ]
+                },
+                "lj": {
+                    name: "跳遠",
+                    unit: "米 (m)",
+                    type: "distance",
+                    M: [
+                        { rank: 1, display: "7.09", val: 7.09 },
+                        { rank: 2, display: "7.03", val: 7.03 },
+                        { rank: 3, display: "7.02", val: 7.02 },
+                        { rank: 4, display: "6.98", val: 6.98 },
+                        { rank: 5, display: "6.88", val: 6.88 },
+                        { rank: 6, display: "6.87", val: 6.87 },
+                        { rank: 7, display: "6.86", val: 6.86 },
+                        { rank: 8, display: "6.68", val: 6.68 },
+                        { rank: 9, display: "6.66", val: 6.66 },
+                        { rank: 10, display: "6.65", val: 6.65 }
+                    ],
+                    F: [
+                        { rank: 1, display: "5.80", val: 5.80 },
+                        { rank: 2, display: "5.70", val: 5.70 },
+                        { rank: 3, display: "5.56", val: 5.56 },
+                        { rank: 4, display: "5.43", val: 5.43 },
+                        { rank: 5, display: "5.42", val: 5.42 },
+                        { rank: 6, display: "5.39", val: 5.39, note: "並列第 6 名" },
+                        { rank: 6, display: "5.39", val: 5.39, note: "並列第 6 名" },
+                        { rank: 8, display: "5.37", val: 5.37 },
+                        { rank: 9, display: "5.28", val: 5.28, note: "並列第 9 名" },
+                        { rank: 9, display: "5.28", val: 5.28, note: "並列第 9 名" }
+                    ]
+                },
+                "tj": {
+                    name: "三級跳",
+                    unit: "米 (m)",
+                    type: "distance",
+                    M: [
+                        { rank: 1, display: "15.10", val: 15.10 },
+                        { rank: 2, display: "14.23", val: 14.23 },
+                        { rank: 3, display: "14.11", val: 14.11 },
+                        { rank: 4, display: "13.98", val: 13.98 },
+                        { rank: 5, display: "13.79", val: 13.79 },
+                        { rank: 6, display: "13.61", val: 13.61 },
+                        { rank: 7, display: "13.59", val: 13.59 },
+                        { rank: 8, display: "13.53", val: 13.53 },
+                        { rank: 9, display: "13.52", val: 13.52 },
+                        { rank: 10, display: "13.26", val: 13.26 }
+                    ],
+                    F: [
+                        { rank: 1, display: "11.24", val: 11.24 },
+                        { rank: 2, display: "11.18", val: 11.18 },
+                        { rank: 3, display: "10.88", val: 10.88 },
+                        { rank: 4, display: "10.51", val: 10.51 },
+                        { rank: 5, display: "10.48", val: 10.48 },
+                        { rank: 6, display: "10.31", val: 10.31 },
+                        { rank: 7, display: "10.22", val: 10.22, note: "並列第 7 名" },
+                        { rank: 7, display: "10.22", val: 10.22, note: "並列第 7 名" },
+                        { rank: 9, display: "10.19", val: 10.19 },
+                        { rank: 10, display: "10.16", val: 10.16 }
+                    ]
+                }
             }
         };
 
         let u20State = {
+            age: "U20",
             event: "100m",
             gender: "M"
         };
 
+        const u20AgeBtns = document.querySelectorAll('.u20-age-btn');
         const u20EventBtns = document.querySelectorAll('.u20-event-btn');
         const u20GenderBtns = document.querySelectorAll('.u20-gender-btn');
         const u20TableTitle = document.getElementById('u20-table-title');
         const u20TableSubtitle = document.getElementById('u20-table-subtitle');
         const u20UnitBadge = document.getElementById('u20-unit-badge');
         const u20Tbody = document.getElementById('u20-tbody');
+        const u20AnalyzerSubtitle = document.getElementById('u20-analyzer-subtitle');
         const u20AnalyzerCurrentLabel = document.getElementById('u20-analyzer-current-label');
         const u20InputLabel = document.getElementById('u20-input-label');
         const u20ScoreInput = document.getElementById('u20-score-input');
@@ -2081,6 +2755,14 @@
         const u20MetricTop1Val = document.getElementById('u20-metric-top1-val');
 
         function updateU20ButtonStyles() {
+            u20AgeBtns.forEach(btn => {
+                if (btn.dataset.age === u20State.age) {
+                    btn.className = "u20-age-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm";
+                } else {
+                    btn.className = "u20-age-btn bg-white text-navy hover:bg-slate-200 font-bold py-2.5 px-3 rounded-lg text-sm transition border border-slate-200";
+                }
+            });
+
             u20EventBtns.forEach(btn => {
                 if (btn.dataset.event === u20State.event) {
                     btn.className = "u20-event-btn bg-orange text-white font-bold py-2.5 px-3 rounded-lg text-sm transition shadow-sm";
@@ -2099,25 +2781,30 @@
         }
 
         function renderU20Table() {
-            const eventObj = HK_U20_RANKINGS_2026[u20State.event];
+            const ageData = HK_JUNIOR_RANKINGS_2026[u20State.age];
+            const eventObj = ageData[u20State.event];
             const list = eventObj[u20State.gender];
-            const genderLabel = u20State.gender === "M" ? "男子 U20" : "女子 U20";
+            const genderLabel = u20State.gender === "M" ? `男子 ${u20State.age}` : `女子 ${u20State.age}`;
+            const displayEventName = typeof eventObj.getEventTitle === "function" ? eventObj.getEventTitle(u20State.gender) : eventObj.name;
 
-            u20TableTitle.textContent = `${genderLabel} — ${eventObj.name} 全港排名成績指標`;
+            u20TableTitle.textContent = `${genderLabel} — ${displayEventName} 全港排名成績指標`;
             u20TableSubtitle.textContent = u20State.gender === "M"
-                ? "Hong Kong Ranking <Men (U20)> (2026-01-01 to 2026-12-31)"
-                : "Hong Kong Ranking <Women (U20)> (2026-01-01 to 2026-10-31)";
+                ? `Hong Kong Ranking <Men (${u20State.age})> (2026-01-01 to 2026-10-31)`
+                : `Hong Kong Ranking <Women (${u20State.age})> (2026-01-01 to 2026-10-31)`;
             u20UnitBadge.textContent = `單位：${eventObj.unit}`;
-            u20AnalyzerCurrentLabel.textContent = `${genderLabel} ${eventObj.name}`;
+            u20AnalyzerSubtitle.textContent = `即時差距分析器｜輸入你的個人成績，對比全港 ${u20State.age} 頭 10 名及榜首紀錄`;
+            u20AnalyzerCurrentLabel.textContent = `${genderLabel} ${displayEventName}`;
 
             if (eventObj.type === "distance") {
-                u20InputLabel.textContent = "請輸入你的個人跳遠成績（米）：";
-                u20ScoreInput.placeholder = "例如：6.20";
-                u20InputHelper.textContent = "提示：請輸入米數（例如 6.20 代表 6米20）。";
+                const sampleVal = u20State.event === "hj" ? "1.80" : (u20State.event === "tj" ? "13.00" : "6.20");
+                u20InputLabel.textContent = `請輸入你的個人${displayEventName}成績（米）：`;
+                u20ScoreInput.placeholder = `例如：${sampleVal}`;
+                u20InputHelper.textContent = `提示：請輸入米數（例如 ${sampleVal} 代表 ${sampleVal.replace('.', '米')}）。`;
             } else {
-                u20InputLabel.textContent = `請輸入你的個人 ${eventObj.name} 成績（秒）：`;
-                u20ScoreInput.placeholder = u20State.event === "100m" ? "例如：11.20" : (u20State.event === "200m" ? "例如：23.00" : "例如：53.50");
-                u20InputHelper.textContent = "提示：請輸入秒數（例如 53.50）。";
+                const sampleVal = u20State.event === "100m" ? "11.20" : (u20State.event === "200m" ? "23.00" : (u20State.event === "400m" ? "53.50" : "15.20"));
+                u20InputLabel.textContent = `請輸入你的個人 ${displayEventName} 成績（秒）：`;
+                u20ScoreInput.placeholder = `例如：${sampleVal}`;
+                u20InputHelper.textContent = `提示：請輸入秒數（例如 ${sampleVal}）。`;
             }
 
             u20Tbody.innerHTML = "";
@@ -2125,22 +2812,22 @@
             list.forEach((item, idx) => {
                 const tr = document.createElement('tr');
                 let badgeHtml = "";
-                let roleText = "全港 U20 頭十名";
+                let roleText = `全港 ${u20State.age} 頭十名`;
 
                 if (item.rank === 1) {
                     tr.className = "bg-orange-light/60 font-bold";
                     badgeHtml = `<span class="inline-flex items-center space-x-1.5 bg-orange text-white text-xs font-extrabold px-2.5 py-1 rounded-md"><i class="fa-solid fa-crown"></i><span>第 1 名</span></span>`;
-                    roleText = "全港 U20 榜首指標";
+                    roleText = `全港 ${u20State.age} 榜首指標`;
                 } else if (item.rank === 2) {
                     badgeHtml = `<span class="inline-block bg-slate-200 text-navy text-xs font-bold px-2.5 py-1 rounded-md">第 2 名</span>`;
-                    roleText = "全港 U20 第二名";
+                    roleText = `全港 ${u20State.age} 第二名`;
                 } else if (item.rank === 3) {
                     badgeHtml = `<span class="inline-block bg-amber-100 text-amber-900 text-xs font-bold px-2.5 py-1 rounded-md">第 3 名</span>`;
-                    roleText = "全港 U20 第三名";
+                    roleText = `全港 ${u20State.age} 第三名`;
                 } else if (idx === 9) {
                     tr.className = "bg-slate-50/80";
                     badgeHtml = `<span class="inline-block bg-navy text-white text-xs font-bold px-2.5 py-1 rounded-md">第 ${item.rank} 名</span>`;
-                    roleText = "全港 U20 頭十名門檻";
+                    roleText = `全港 ${u20State.age} 頭十名門檻`;
                 } else {
                     badgeHtml = `<span class="inline-block bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-1 rounded-md">第 ${item.rank} 名</span>`;
                 }
@@ -2160,7 +2847,7 @@
                 runU20GapAnalysis();
             } else {
                 u20AnalysisMetrics.classList.add('hidden');
-                u20AnalysisStatus.innerHTML = "請於上方輸入你的成績並點擊「即時分析」，系統將自動計算你與全港 U20 第 10 名門檻及第 1 名榜首的差距。";
+                u20AnalysisStatus.innerHTML = `請於上方輸入你的成績並點擊「即時分析」，系統將自動計算你與全港 ${u20State.age} 第 10 名門檻及第 1 名榜首的差距。`;
             }
         }
 
@@ -2172,10 +2859,12 @@
                 return;
             }
 
-            const eventObj = HK_U20_RANKINGS_2026[u20State.event];
+            const ageData = HK_JUNIOR_RANKINGS_2026[u20State.age];
+            const eventObj = ageData[u20State.event];
             const list = eventObj[u20State.gender];
-            const genderLabel = u20State.gender === "M" ? "男子 U20" : "女子 U20";
-            const fullTitle = `${genderLabel} ${eventObj.name}`;
+            const genderLabel = u20State.gender === "M" ? `男子 ${u20State.age}` : `女子 ${u20State.age}`;
+            const displayEventName = typeof eventObj.getEventTitle === "function" ? eventObj.getEventTitle(u20State.gender) : eventObj.name;
+            const fullTitle = `${genderLabel} ${displayEventName}`;
 
             const top1Item = list[0];
             const top10Item = list[list.length - 1];
@@ -2254,6 +2943,14 @@
                 }
             }
         }
+
+        u20AgeBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                u20State.age = btn.dataset.age;
+                updateU20ButtonStyles();
+                renderU20Table();
+            });
+        });
 
         u20EventBtns.forEach(btn => {
             btn.addEventListener('click', () => {
